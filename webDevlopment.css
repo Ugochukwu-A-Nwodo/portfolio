@@ -1,0 +1,30 @@
+.div-body{
+    max-width: 1200px;
+}
+.longBanner{
+    display: flex;
+    margin: 0;
+    justify-content: center;
+}
+.longBanner div{
+    padding-top: 20px;
+    max-width: 400px;
+    max-height: 700px;
+    margin: 20px;
+}
+.first img,
+.second img,
+.third img{
+    width: 85%;
+    height: 100%;
+}
+.content-list-with-Desc{
+    display: flex;
+}
+.content-list-with-Desc2 ol div{
+    width: 500px;
+}
+.content-list img{
+    width: 320px;
+    height: 200px;
+}
